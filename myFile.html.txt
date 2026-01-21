@@ -1,7 +1,7 @@
 class A{
 public static void main(String Args[]){
-int a =10;
-int b=20;
+private int a =10;
+private int b=20;
 s.o.pln(a+b);
 }
 }
